@@ -41,21 +41,69 @@ const APP_STYLES = `
     --font-serif: 'Sacramento', cursive;
   }
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-width: 0; border-style: solid; border-color: currentColor; }
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body { font-family: var(--font-sans); background-color: var(--coffee-50); color: var(--coffee-900); line-height: 1.7; -webkit-font-smoothing: antialiased; }
-  h1, h2, h3, h4, h5, h6 { font-family: var(--font-serif); font-weight: 400; line-height: 1.2; color: inherit; }
-  button { font-family: inherit; font-size: 100%; margin: 0; background-color: transparent; cursor: pointer; -webkit-appearance: button; }
-  img { display: block; max-width: 100%; height: auto; }
-  a { color: inherit; text-decoration: none; }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 
-  .app-container { display: flex; flex-direction: column; min-height: 100vh; }
-  .main-content { flex-grow: 1; width: 100%; }
+  html {
+    scroll-behavior: smooth;
+   }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--coffee-50);
+    color: var(--coffee-900);
+    line-height: 1.7;
+   }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.2;
+   }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: transparent; }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    }
+
+  .app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    }
+
+  .main-content {
+    flex-grow: 1;
+    width: 100%;
+    }
+
+  .container {
+    width: 1024px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    }
   
-  .container { width: 1024px; margin: 0 auto; padding: 0 1.5rem; }
   
-  .text-serif { font-family: var(--font-serif); }
-  .text-italic { font-style: italic; }
+  .text-serif {
+    font-family: var(--font-serif); }
+
+  .text-italic {
+    font-style: italic; }
 `;
 
 export default App;

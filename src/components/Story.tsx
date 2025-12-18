@@ -139,7 +139,7 @@ const ABOUT_STYLES = `
     border-radius: 1rem;
     border: 1px solid var(--coffee-200);
     text-align: center;
-    transition: transform 0.3s ease;
+    transition: transform 0.2s;
   }
 
   .value-card:hover {

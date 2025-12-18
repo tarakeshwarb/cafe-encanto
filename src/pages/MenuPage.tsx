@@ -9,6 +9,7 @@ const MenuPage: React.FC = () => {
       <Menu />
       <VirtualAi />
       <Footer />
+      
     </main>
   );
 };

@@ -11,6 +11,7 @@ const HomePage: React.FC = () => {
       <Ambience />
       <VirtualAi />
       <Footer />
+      
     </>
   );
 };

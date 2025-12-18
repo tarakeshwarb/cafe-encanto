@@ -44,22 +44,22 @@ const Header: React.FC = () => {
 const HEADER_STYLES = `
   .header {
     position: fixed;
+    z-index: 50;
     top: 0;
     left: 0;
     right: 0;
-    z-index: 50;
-    transition: all 0.4s ease;
     padding: 1rem 0;
     background-color: rgba(248, 250, 248, 0.3);
     backdrop-filter: blur(16px);
-    box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.05);
-  }
+    box-shadow: 0 4px 20px -5px rgba(0, 0, 0, 0.05); 
+    }
 
   .header-content {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-  }
+    align-items: center; 
+    
+    }
 
   .logo {
     display: flex;
@@ -69,8 +69,7 @@ const HEADER_STYLES = `
     font-size: 2.25rem;
     font-weight: 400;
     color: var(--coffee-900);
-    transition: color 0.3s ease;
-  }
+    }
 
   .logo-img {
     width: 50px;
@@ -78,13 +77,13 @@ const HEADER_STYLES = `
     object-fit: contain;
     display: block;
     border: 1px solid rgba(90, 61, 42, 0.2);
-  }
+    }
 
   .nav-desktop {
     display: flex;
     gap: 2.5rem;
     align-items: center;
-  }
+    }
 
   .nav-link {
     font-size: 0.875rem;
@@ -92,7 +91,7 @@ const HEADER_STYLES = `
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--coffee-800);
-  }
+    }
 
   .btn-order-header {
     padding: 0.75rem 1.75rem;
@@ -103,8 +102,8 @@ const HEADER_STYLES = `
     letter-spacing: 0.05em;
     background-color: var(--coffee-800);
     color: #fff;
-    transition: all 0.2s;
-  }
+    
+    }
 `;
 
 export default Header;

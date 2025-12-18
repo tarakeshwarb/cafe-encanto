@@ -13,7 +13,7 @@ const Ambience: React.FC = () => {
         <div className="a-header">
           <span className="subtitle">The Space</span>
           <h2 className="title">
-            Industrial Chic <br />
+          Industrial Chic <br />
             <span className="text-italic">Meets Cozy Comfort</span>
           </h2>
           <p className="desc">
@@ -62,8 +62,7 @@ const Ambience: React.FC = () => {
 const AMBIENCE_STYLES = `
   .section {
     padding: 8rem 0;
-    background-color: var(--coffee-50);
-  }
+    background-color: var(--coffee-50); }
   
   .a-header {
     text-align: center;
@@ -82,66 +81,67 @@ const AMBIENCE_STYLES = `
     margin-bottom: 1rem;
     display: block;
     font-family: var(--font-sans);
-  }
+    }
 
   .title {
     font-size: 4rem;
     color: var(--coffee-900);
     margin-bottom: 1.5rem;
     line-height: 1.1;
-  }
+    }
 
   .title span {
     color: var(--coffee-600);
-    font-family: var(--font-serif);
-  }
+    font-family: var(--font-serif); 
+    }
 
   .desc {
     color: var(--coffee-600);
     font-size: 1.125rem;
     line-height: 1.8;
+
     max-width: 600px;
-    margin: 0 auto;
-  }
+    margin: 0 auto;   
+    }
 
   .grid {
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr;
     grid-template-rows: 300px 300px;
     gap: 1.5rem;
-  }
+    }
 
   .card {
     border-radius: 1.5rem;
     overflow: hidden;
     cursor: pointer;
-  }
+    }
 
   .item-large {
     grid-column: 1 / 2;
-    grid-row: 1 / 3;
-  }
+    grid-row: 1 / 3; }
 
   .item-wide {
     grid-column: 2 / 4;
     grid-row: 1 / 2;
-  }
+    }
 
   .item-small-1 {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
-  }
+    }
 
   .item-small-2 {
     grid-column: 3 / 4;
     grid-row: 2 / 3;
-  }
+     }
 
   .img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+
   }
 
   .card:hover .img {

@@ -100,17 +100,18 @@ const Menu: React.FC = () => {
 };
 
 const MENU_STYLES = `
-  .menu-section {
+
+.menu-section {
     padding: 8rem 0;
     position: relative;
     background-color: var(--coffee-50);
     overflow: hidden;
     min-height: 100vh;
-  }
+    }
   .relative {
     position: relative;
     z-index: 1;
-  }
+    }
 
   .menu-bg-1 {
     position: absolute;
@@ -120,7 +121,7 @@ const MENU_STYLES = `
     height: 600px;
     border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
     background-color: var(--coffee-400);
-  }
+    }
 
   .menu-bg-2 {
     position: absolute;
@@ -130,8 +131,8 @@ const MENU_STYLES = `
     height: 600px;
     border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
     background-color: var(--coffee-300);
-  
-  }
+
+    }
 
   .menu-bg-3 {
     position: absolute;
@@ -141,8 +142,7 @@ const MENU_STYLES = `
     height: 450px;
     border-radius: 50% 50% 30% 70% / 50% 60% 40% 40%;
     background-color: var(--coffee-200);
-  
-  }
+    }
 
   .menu-header {
     display: flex;
@@ -152,11 +152,11 @@ const MENU_STYLES = `
     margin-bottom: 5rem;
     text-align: center;
     gap: 2rem;
-  }
+    }
 
   .menu-title-block {
     max-width: 40rem;
-  }
+    }
 
   .menu-subtitle {
     color: var(--coffee-500);
@@ -167,31 +167,31 @@ const MENU_STYLES = `
     margin-bottom: 1rem;
     display: block;
     font-family: var(--font-sans);
-  }
+    }
 
   .menu-title {
     font-size: 5rem;
     color: var(--coffee-900);
-  }
+    }
 
   .menu-title span {
     color: var(--coffee-600);
     display: block;
     font-size: 0.7em;
     margin-top: 0.5rem;
-  }
+    }
 
   .menu-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 4rem 2rem;
-  }
+    }
 
   .menu-card {
     cursor: pointer;
     display: flex;
     flex-direction: column;
-  }
+    }
 
   .menu-img-container {
     position: relative;
@@ -200,18 +200,18 @@ const MENU_STYLES = `
     border-radius: 1rem;
     margin-bottom: 1.5rem;
     background-color: var(--coffee-50);
-  }
+    }
 
   .menu-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.8s ease;
-  }
+    transition: transform 0.8s ;
+    }
 
   .menu-card:hover .menu-img {
     transform: scale(1.1);
-  }
+    }
 
   .menu-item-name {
     font-size: 1.75rem;
@@ -219,13 +219,13 @@ const MENU_STYLES = `
     font-weight: 400;
     color: var(--coffee-900);
     margin-bottom: 0.75rem;
-  }
+    }
 
   .menu-item-desc {
     color: var(--coffee-500);
     font-size: 0.9rem;
     line-height: 1.6;
-  }
+    }
 `;
 
 export default Menu;
